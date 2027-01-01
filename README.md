@@ -1,5 +1,3 @@
-README.md
-
 # Personal Portfolio Website
 
 A personal portfolio website designed and developed to introduce myself, showcase my academic projects, and provide an overview of my educational and professional background.
