@@ -1,11 +1,15 @@
 * {
-  font-family: "Aptos", Verdana, Geneva, Tahoma, sans-serif;
+  font-family: "Aptos Light", Verdana, Geneva, Tahoma, sans-serif;
   font-weight: 300;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 .glass-header {
   position: fixed;
-  top: 50px;
+  top: 30px;
   left: 50%;
   transform: translateX(-50%);
 
@@ -56,7 +60,7 @@
 
 
 #home {
-  -background: lightblue;
+  background: lightblue;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -65,7 +69,7 @@
   max-width: 1100px;
   min-height: 70vh;
   margin: 0 auto;
-  padding: 180px 0;
+  padding: 140px 0;
 }
 
 #introduction {
@@ -111,17 +115,15 @@
 }
 
 #projects {
+  background: rgb(211, 144, 238);
   max-width: 1100px;
   margin: 0 auto;
-  padding: 260px 20px;
-  -background: lightgray;
-  min-height: 50vh;
+  padding: 160px 20px;
+  min-height: 10vh;
 }
 
 #projects-text {
-
-  font-size: 1.5em;
-
+  font-size: 1em;
 }
 
 #projects-cards {
@@ -135,7 +137,7 @@
   -background: lightgray;
   display: flex;
   flex-direction: column;
-  padding: 30px;
+  padding: 20px;
   height: 100%;
   box-sizing: border-box;
   border-radius: 30px;
@@ -150,16 +152,23 @@
 }
 
 .project-card h3 {
-  font-size: 1.5em;
-  margin-top: 10px;
+  font-size: 28;
+  background: rgba(255, 255, 255, 0.12);
+  margin-top: 8px;
 }
 
 .project-card p {
+  font-size: 16;
+  line-height: 1.5;
+  margin-top: 0px;
+  background: rgba(255, 255, 255, 0.12);
   flex-grow: 1;
 }
 
 .project-card .cv-button {
-  margin-top: 10px; align-self: flex-start;
+  margin-top: 10px;
+  align-self: flex-start;
+  font-size: 14px;
 }
 
 
@@ -171,11 +180,7 @@
   padding: 50px 0;
 }
 
-#contact {
-  background: lightgoldenrodyellow;
-  min-height: 100vh;
-  padding: 50px 0;
-}
+
 
 .social-dock {
   position: fixed;
@@ -228,6 +233,285 @@
 .social-dock a:last-child:hover {
   color: #000;
 }
+
+
+
+
+
+
+
+
+/* ==============================
+   CONTACT SECTION
+================================ */
+
+.contact-section {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 650px;
+    margin: 0 auto;
+    padding: 35px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#contact-form {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 50px;
+    align-items: center;
+}
+
+/* ==============================
+   LEFT SIDE
+================================ */
+
+#text h3 {
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+#text p {
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 420px;
+  margin-bottom: 45px;
+  -opacity: 0.7;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: fit-content;
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-family: inherit;
+  font-size: 15px;
+  color: inherit;
+  cursor: pointer;
+  transition: opacity 0.25s ease,
+    transform 0.25s ease;
+}
+
+.contact-link i {
+  width: 20px;
+  font-size: 17px;
+  opacity: 0.65;
+}
+
+.contact-link:hover {
+  opacity: 0.65;
+  transform: translateX(5px);
+}
+
+
+/* ==============================
+   COPY TOAST
+================================ */
+
+.copy-toast {
+  position: fixed;
+  bottom: 35px;
+  left: 50%;
+  transform: translate(-50%, 20px);
+  padding: 13px 22px;
+  border-radius: 12px;
+  background: #222;
+  color: white;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.copy-toast.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.copy-toast i {
+  color: #70d6a0;
+}
+
+
+/* ==============================
+   FORM CARD
+================================ */
+
+#form {
+  background: white;
+  padding: 25px;
+  border-radius: 30px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.17);
+}
+
+
+/* ==============================
+   FORM FIELDS
+================================ */
+
+#form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  -gap: 50px;
+}
+
+.form-group label {
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 15px 16px;
+  border: 1px solid #dddddd;
+  border-radius: 14px;
+  outline: none;
+
+  font-size: 14px;
+
+  background: transparent;
+  transition: border-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.form-group textarea {
+  resize: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #888888;
+  box-shadow: 0 0 0 3px rgba(128, 128, 128, 0.1);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #999999;
+}
+
+
+/* ==============================
+   SEND BUTTON
+================================ */
+
+.send-button {
+  background-color: rgb(90, 147, 253);
+  color: white;
+  font-size: 14px;
+  padding: 10px 45px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  gap: 12px;
+  width: fit-content;
+}
+
+.form-result {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 850px) {
+
+  .contact-section {
+    padding: 100px 6%;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    max-width: 600px;
+  }
+
+  .contact-info h2 {
+    font-size: 36px;
+  }
+
+  .contact-form-card {
+    transform: none;
+    padding: 35px;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .contact-section {
+    padding: 80px 5%;
+  }
+
+  .contact-info h2 {
+    font-size: 30px;
+  }
+
+  .contact-description {
+    font-size: 14px;
+  }
+
+  .contact-form-card {
+    padding: 25px 20px;
+  }
+
+  .contact-link {
+    font-size: 13px;
+  }
+}
+
+
+
+/* ==============================
+   FOOTER
+================================ */
+
+.site-footer {
+    width: 75%;
+    margin: 0 auto;
+    padding: 30px 0;
+    font-size: 13px;
+    color: rgb(173, 173, 173);
+}
+
+.footer-container {
+    max-width: auto;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-top: 1px solid rgba(0, 0, 0, 0.10);
+    padding-top: 25px;
+}
+
+
 
 
 

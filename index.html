@@ -7,7 +7,7 @@
     <title>Mohsen Gharehbeiglou</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -55,29 +55,39 @@
         <div id="projects-cards">
             <div class="project-card">
                 <h3>Personal Portfolio Website</h3>
-                <p>A personal portfolio website designed and developed to showcase my background, technical skills, and projects, features a clean and glassmorphic interface.</p>
+                <p>A personal portfolio website designed and developed to showcase my background, technical skills, and
+                    projects, features a clean and glassmorphic interface.</p>
                 <a href="https://github.com/Mohsen-Gharehbeiglou/Portfolio" target="_blank" class="cv-button">
                     View Project on Github
                 </a>
             </div>
             <div class="project-card">
                 <h3>Containerised System Information API</h3>
-                <p>A containerised REST API built with Docker Compose, using Apache/PHP and a persistent C backend written in C. The two services communicate through a custom UDP protocol to retrieve system information.</p>
-                <a href="https://github.com/Mohsen-Gharehbeiglou/" target="_blank" class="cv-button">
+                <p>A containerised REST API built with Docker Compose, using Apache/PHP and a persistent C backend
+                    written in C. The two services communicate through a custom UDP protocol to retrieve system
+                    information.</p>
+                <a href="https://github.com/Mohsen-Gharehbeiglou/Containerised-System-Information-API" target="_blank"
+                    class="cv-button">
                     View Project on Github
                 </a>
             </div>
             <div class="project-card">
                 <h3>Geometric Shapes</h3>
-                <p>An interactive C# console application for creating and displaying geometric shapes using object-oriented design principles. Features class hierarchies, interfaces, customizable colors, and shape sorting by area and perimeter.</p>
-                <a href="https://github.com/Mohsen-Gharehbeiglou/" target="_blank" class="cv-button">
+                <p>An interactive C# console application for creating and displaying geometric shapes using
+                    object-oriented design principles. Features class hierarchies, interfaces, customizable colors, and
+                    shape sorting by area and perimeter.</p>
+                <a href="https://github.com/Mohsen-Gharehbeiglou/Geometric-Shapes" target="_blank" class="cv-button">
                     View Project on Github
                 </a>
             </div>
             <div class="project-card">
-                <h3>Network Traffic Analysis & HTTP Session Analyzer</h3>
-                <p>A network analysis project focused on capturing and inspecting HTTPS traffic using Wireshark. Includes TLS traffic decryption, HTTP request and response analysis, and a PowerShell script to extract session details, redact sensitive authentication tokens, and generate traffic statistics.</p>
-                <a href="https://github.com/Mohsen-Gharehbeiglou/" target="_blank" class="cv-button">
+                <h3>Network Traffic Analyzer</h3>
+                <p>A network analysis project focused on capturing and inspecting HTTPS traffic using Wireshark.
+                    Includes TLS traffic decryption, HTTP request and response analysis, and a PowerShell script to
+                    extract session details, redact sensitive authentication tokens, and generate traffic statistics.
+                </p>
+                <a href="https://github.com/Mohsen-Gharehbeiglou/Network-Traffic-Analyzer" target="_blank"
+                    class="cv-button">
                     View Project on Github
                 </a>
             </div>
@@ -86,9 +96,68 @@
     <section id="about">
         about
     </section>
-    <section id="contact">
-        contact
+    <section class="contact-section" id="contact">
+        <div id="contact-form">
+            <div id="text">
+                <h3>Let's get in touch.</h3>
+                <p> Have a question, an idea, or an opportunity? I'd be happy to hear from you.</p>
+                <div class="contact-links">
+                    <button class="contact-link" data-copy="https://www.myweb.com">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>www.myweb.com</span>
+                    </button>
+                    <button class="contact-link" data-copy="mohsen2940810@gmail.com">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>mohsen2940810@gmail.com</span>
+                    </button>
+                    <button class="contact-link" data-copy="https://linkedin.com/in/mohsen-gh">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <span>linkedin.com/in/mohsen-gh</span>
+                    </button>
+                    <button class="contact-link" data-copy="https://github.com/Mohsen-Gharehbeiglou">
+                        <i class="fa-brands fa-github"></i>
+                        <span>github.com/Mohsen-Gharehbeiglou</span>
+                    </button>
+                </div>
+                <div class="copy-toast" id="copyToast">
+                    <i class="fa-solid fa-check"></i>
+                    Address copied to clipboard!
+                </div>
+            </div>
+            <div id="form">
+                <form id="contactForm">
 
+                    <input type="hidden" name="access_key" value="730b833b-70ea-4c77-ad72-76f4792b9eb7">
+
+                    <input type="hidden" name="subject" value="Geschickt von der Portfolio-Website">
+
+                    <input type="hidden" name="from_name" value="Portfolio Website">
+
+                    <!-- Honeypot -->
+                    <input type="checkbox" name="botcheck" style="display:none;">
+
+                    <div class="form-group">
+                        <input type="text" id="contactName" name="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="contactEmail" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="contactMessage" name="message" rows="8" placeholder="Write your message here..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="send-button" id="sendButton">
+                        <span>Send</span>
+                    </button>
+
+                    <p id="formResult" class="form-result"></p>
+
+                </form>
+            </div>
+        </div>
     </section>
 
     <script>
@@ -111,6 +180,22 @@
             });
         };
     </script>
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <div class="footer-info">
+                <h3>Mohsen Gharehbeiglou</h3>
+                <p>Vienna, Austria</p>
+            </div>
+
+            <div class="footer-copyright">
+                <span>© 2027</span>
+                <span>All rights reserved.</span>
+            </div>
+
+        </div>
+    </footer>
+
 
 </body>
 
